@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 950 300" width="950" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Roaring Cyber Lion — animated GitHub profile banner</title>
+<desc id="desc">A glowing golden cyber lion strides onto the screen, opens its mouth, sends out luminous roar waves, then repeats.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061322"/><stop offset=".55" stop-color="#0b1427"/><stop offset="1" stop-color="#110c20"/></linearGradient>
+ <linearGradient id="mane" x2=".8" y2="1"><stop stop-color="#ffe8a6"/><stop offset=".26" stop-color="#ffbf4c"/><stop offset=".72" stop-color="#b95d1d"/><stop offset="1" stop-color="#582c25"/></linearGradient>
+ <linearGradient id="fur" x2=".1" y2=".95"><stop stop-color="#ffe8b2"/><stop offset=".55" stop-color="#e9a647"/><stop offset="1" stop-color="#a24c22"/></linearGradient>
+ <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ad5e2c"/><stop offset=".5" stop-color="#f4b450"/><stop offset="1" stop-color="#53342a"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffbd53" stop-opacity=".24"/><stop offset="1" stop-color="#ffbd53" stop-opacity="0"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+ <filter id="goldGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#6abddb" stroke-opacity=".085" stroke-width="1"/></pattern>
+</defs>
+<style>
+  .lion { animation: enter 9s cubic-bezier(.2,.7,.3,1) infinite; transform-box: view-box; }
+  .mane { animation: ruffle 9s ease-in-out infinite; transform-origin:250px 145px; }
+  .jaw { animation: jaw 9s ease-in-out infinite; transform-origin:250px 176px; }
+  .mouth { animation: mouth 9s ease-in-out infinite; transform-origin:250px 176px; }
+  .eyes { animation: blink 9s ease-in-out infinite; transform-origin:255px 121px; }
+  .legFront { animation: step 9s ease-in-out infinite; transform-origin:190px 215px; }
+  .tail { animation: tail 3s ease-in-out infinite alternate; transform-origin:130px 208px; }
+  .roar { animation: roar 9s ease-out infinite; transform-origin:360px 160px; }
+  .roar2 { animation-delay: .13s; }
+  .roar3 { animation-delay: .26s; }
+  .word { animation: appear 9s ease-in-out infinite; }
+  .status { animation: pulse 2.5s ease-in-out infinite; }
+  .sparks { animation: particles 9s ease-in-out infinite; }
+  @keyframes enter {0%,2%{transform:translateX(-380px);opacity:0} 9%{opacity:1} 28%,82%{transform:translateX(0);opacity:1} 91%,100%{transform:translateX(30px);opacity:0}}
+  @keyframes ruffle {0%,25%,75%,100%{transform:rotate(0deg) scale(1)} 42%,55%{transform:rotate(-3deg) scale(1.06)} 62%{transform:rotate(2deg) scale(1.025)}}
+  @keyframes jaw {0%,31%,64%,100%{transform:translateY(0)} 39%,56%{transform:translateY(22px)}}
+  @keyframes mouth {0%,31%,64%,100%{transform:scaleY(.12);opacity:.65} 39%,56%{transform:scaleY(1);opacity:1}}
+  @keyframes blink {0%,28%,30%,33%,100%{transform:scaleY(1)} 29%{transform:scaleY(.09)}}
+  @keyframes step {0%,8%,16%,25%,30%,100%{transform:rotate(0deg)} 12%,21%{transform:rotate(-10deg)}}
+  @keyframes tail {0%{transform:rotate(-5deg)} 100%{transform:rotate(8deg)}}
+  @keyframes roar {0%,32%{opacity:0;transform:translateX(-8px) scale(.75)} 40%{opacity:1;transform:translateX(0) scale(1)} 59%{opacity:.3;transform:translateX(16px) scale(1.25)} 65%,100%{opacity:0;transform:translateX(24px) scale(1.5)}}
+  @keyframes appear {0%,23%{opacity:0;transform:translateY(9px)} 34%,82%{opacity:1;transform:translateY(0)} 95%,100%{opacity:0}}
+  @keyframes pulse {0%,100%{opacity:.45} 50%{opacity:1}}
+  @keyframes particles {0%,15%{opacity:0} 30%,70%{opacity:1} 90%,100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce) { .lion,.mane,.jaw,.mouth,.eyes,.legFront,.tail,.roar,.word,.status,.sparks {animation:none !important} .roar{opacity:0} }
+</style>
+<rect width="950" height="300" rx="22" fill="url(#bg)"/>
+<rect width="950" height="300" rx="22" fill="url(#grid)"/>
+<ellipse cx="265" cy="145" rx="225" ry="140" fill="url(#glow)"/>
+<path d="M 34 258 H 916" stroke="#e6b063" stroke-opacity=".28" stroke-width="1.5"/>
+<path d="M 34 267 H 916" stroke="#5f9ea5" stroke-opacity=".13" stroke-width="1"/>
+<g class="sparks" fill="#fcd387">
+ <circle cx="67" cy="66" r="2" opacity=".6"/><circle cx="118" cy="105" r="1.4" opacity=".75"/>
+ <circle cx="388" cy="63" r="2" opacity=".7"/><circle cx="438" cy="224" r="1.7" opacity=".7"/>
+ <circle cx="72" cy="198" r="1.3" opacity=".75"/><circle cx="379" cy="247" r="1.5" opacity=".8"/>
+</g>
+<g class="lion">
+ <ellipse cx="244" cy="255" rx="171" ry="10" fill="#02060a" opacity=".8"/>
+ <!-- Body and back legs -->
+ <path d="M113 188 C92 177 64 179 57 199 C48 222 57 238 77 235 C67 220 74 208 89 206 C98 204 107 209 113 217" fill="none" stroke="#ca762c" stroke-width="16" stroke-linecap="round" class="tail"/>
+ <path d="M84 218 C107 194 125 175 181 173 C214 178 258 202 265 232 L245 246 117 243 99 230 Z" fill="url(#body)" stroke="#f9c56e" stroke-opacity=".35" stroke-width="2"/>
+ <path d="M119 213 L110 249 Q124 258 143 250 L155 218" fill="url(#body)" stroke="#c87f38" stroke-width="2"/>
+ <path d="M177 208 L169 250 Q189 260 206 249 L210 216" fill="url(#body)" stroke="#c87f38" stroke-width="2"/>
+ <g class="legFront">
+  <path d="M214 207 Q228 223 220 246 Q242 258 259 245 L250 212" fill="url(#fur)" stroke="#d48940" stroke-width="2"/>
+ </g>
+ <!-- Mane star shape -->
+ <g class="mane">
+  <polygon points="250.0,44.0 268.5,64.1 293.8,54.0 301.7,80.1 329.0,82.0 324.8,109.0 348.5,122.5 333.0,145.0 348.5,167.5 324.8,181.0 329.0,208.0 301.7,209.9 293.8,236.0 268.5,225.9 250.0,246.0 231.5,225.9 206.2,236.0 198.3,209.9 171.0,208.0 175.2,181.0 151.5,167.5 167.0,145.0 151.5,122.5 175.2,109.0 171.0,82.0 198.3,80.1 206.2,54.0 231.5,64.1" fill="url(#mane)" stroke="#f7c36a" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="249" cy="145" rx="83" ry="84" fill="#8e421d" stroke="#ed9c39" stroke-width="5"/>
+  <path d="M180 122 Q171 83 207 66 M291 72 Q340 102 328 149 M190 186 Q211 229 256 223 M295 209 Q325 190 330 165" fill="none" stroke="#ffcf76" stroke-opacity=".58" stroke-width="5" stroke-linecap="round"/>
+  <path d="M182 147 Q204 157 202 194 M315 133 Q298 155 308 191" fill="none" stroke="#60351d" stroke-opacity=".65" stroke-width="10"/>
+ </g>
+ <!-- Ears -->
+ <path d="M191 87 Q173 60 194 56 Q220 53 224 82" fill="#df8e35" stroke="#ffd58a" stroke-width="3"/>
+ <path d="M275 82 Q283 54 308 55 Q326 68 304 94" fill="#df8e35" stroke="#ffd58a" stroke-width="3"/>
+ <path d="M194 77 Q187 64 204 67" stroke="#6b3a29" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <path d="M295 70 Q309 66 301 81" stroke="#6b3a29" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <!-- Lion face -->
+ <path d="M210 89 Q248 70 288 91 L309 119 Q301 151 279 169 Q255 191 230 169 Q210 146 197 119 Z" fill="url(#fur)" stroke="#ffd58a" stroke-width="3"/>
+ <path d="M203 105 Q228 99 245 116 Q234 132 216 132" fill="#be6c29" opacity=".46"/>
+ <path d="M298 105 Q281 98 262 116 Q275 132 291 132" fill="#be6c29" opacity=".46"/>
+ <g class="eyes">
+  <path d="M217 120 L242 124" stroke="#3f2828" stroke-width="6" stroke-linecap="round"/>
+  <path d="M268 124 L292 120" stroke="#3f2828" stroke-width="6" stroke-linecap="round"/>
+  <path d="M223 123 L239 126 M272 126 L287 123" stroke="#fff0b9" stroke-width="2.5" stroke-linecap="round" filter="url(#goldGlow)"/>
+ </g>
+ <path d="M241 136 Q252 132 263 136 L263 148 Q252 159 242 148 Z" fill="#59302d"/>
+ <!-- Mouth expands in roar -->
+ <ellipse class="mouth" cx="252" cy="173" rx="22" ry="26" fill="#2a1320" stroke="#ca6132" stroke-width="3"/>
+ <path d="M235 164 L240 177 246 165 M258 165 L263 176 269 164" fill="#fff1d1" stroke="#fff1d1" stroke-width="2"/>
+ <g class="jaw">
+  <path d="M229 168 Q251 185 277 167 L272 189 Q253 203 232 187 Z" fill="url(#fur)" stroke="#f2c072" stroke-width="2.5"/>
+  <path d="M242 180 Q254 187 265 179" stroke="#71372a" stroke-width="2" fill="none" stroke-linecap="round"/>
+ </g>
+ <path d="M224 156 Q236 150 241 157 M266 157 Q277 151 286 157" stroke="#ffda91" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <!-- Tech markings -->
+ <path d="M198 109 L188 116 188 137 M307 112 L317 120 317 142" fill="none" stroke="#ffe5a1" stroke-opacity=".62" stroke-width="2"/>
+ <circle cx="188" cy="140" r="3" fill="#ffd38c"/>
+ <circle cx="317" cy="145" r="3" fill="#ffd38c"/>
+</g>
+<!-- Energy roar rings -->
+<g fill="none" stroke="#ffc56b" stroke-linecap="round" filter="url(#goldGlow)">
+ <path class="roar" d="M370 105 Q420 146 370 190" stroke-width="5" opacity="0"/>
+ <path class="roar roar2" d="M390 80 Q465 146 391 217" stroke-width="3.7" opacity="0"/>
+ <path class="roar roar3" d="M412 61 Q510 145 413 237" stroke-width="2.4" opacity="0"/>
+</g>
+<!-- Typography and status -->
+<g class="word">
+ <text x="500" y="96" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="5" fill="#ffca77" font-weight="700">WELCOME TO MY DOMAIN</text>
+ <text x="496" y="155" font-family="Arial,Helvetica,sans-serif" font-size="54" letter-spacing="1.4" fill="#fff4de" font-weight="800">CODE. CREATE.</text>
+ <text x="496" y="206" font-family="Arial,Helvetica,sans-serif" font-size="56" letter-spacing="2.2" fill="#ffbf54" font-weight="800">ROAR.</text>
+ <path d="M499 226 H827" stroke="#ca9451" stroke-opacity=".4" stroke-width="1"/>
+ <circle cx="506" cy="249" r="4" fill="#ffb951" class="status"/>
+ <text x="522" y="253" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.65" fill="#b8bacb">ENGINEERING IDEAS INTO REALITY</text>
+</g>
+</svg>
